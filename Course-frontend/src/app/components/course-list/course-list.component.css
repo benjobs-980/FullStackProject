@@ -1,0 +1,265 @@
+/* Light Theme */
+.light-theme {
+  --bg-color: #f5f5f5;
+  --card-color: #fff;
+  --text-color: #333;
+  --button-color: #007bff;
+  --button-hover: #0056b3;
+}
+
+/* Dark Theme */
+.dark-theme {
+  --bg-color: #1e1e1e;
+  --card-color: #2a2a2a;
+  --text-color: #fff;
+  --button-color: #ff9800;
+  --button-hover: #e68900;
+}
+
+/* Apply variables globally */
+.theme-wrapper {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  min-height: 100vh;
+  padding: 20px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Form and card styles */
+form, li {
+  background-color: var(--card-color);
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+button {
+  background-color: var(--button-color);
+  color: var(--text-color);
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: var(--button-hover);
+}
+
+
+.course-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  margin-bottom: 4px;
+  font-weight: bold;
+}
+
+.form-group input {
+  padding: 6px 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.course-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+.course-form {
+  flex: 1; /* left side */
+}
+
+.company-info {
+  flex: 1; /* right side */
+  background-color: var(--card-color);
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.company-info h2 {
+  margin-bottom: 10px;
+}
+
+.course-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  list-style-type: none; /* Removes the default bullet points */
+  padding: 0;
+  margin: 0;
+}
+
+.course-card {
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-5px); /* Adds a subtle lift effect on hover */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.card-link {
+  text-decoration: none; /* Removes the underline from the link */
+  color: inherit; /* Inherits the text color from the parent */
+  display: block; /* Makes the entire link clickable */
+  padding: 20px;
+}
+
+.card-link h3 {
+  margin-top: 0;
+  font-size: 1.2em;
+}
+
+.card-link p {
+  font-size: 0.9em;
+  color: #555;
+  min-height: 40px;
+}
+
+.card-details {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+  font-weight: bold;
+  color: #007bff; /* A prominent color for the price and duration */
+}
+
+/* --- Basic Card Styling --- */
+.company-card {
+  background-color: linear-gradient(to bottom, #b2d5f9 50%, #ffffff 50%);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden; /* Ensures content stays within rounded corners */
+  margin-bottom: 20px; /* Space between cards, if you have more than one */
+}
+
+/* --- Header Section --- */
+.card-header {
+  background-color: #dde5ec; /* A subtle background color for the header */
+  padding: 20px;
+  border-bottom: 1px solid #e0e6ed;
+}
+
+.card-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #000102; /* A professional dark color */
+  margin: 0;
+  text-align: center;
+}
+
+/* --- Content Section --- */
+.card-content {
+  padding: 20px;
+}
+
+.card-text {
+  font-size: 1rem;
+  line-height: 1.6; /* Improves readability */
+  color: #555;
+  margin: 0;
+}
+
+.about-us-section {
+  padding: 50px 0;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.about-section {
+  margin-bottom: 20px;
+}
+
+.section-title {
+  font-size: 2.2rem;
+  color: #333;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #bcd8f7;
+  padding-bottom: 2px;
+  display: inline-block;
+}
+
+.section-text {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #555;
+}
+
+.about-image-container {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.about-image,
+.student-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.students-gallery {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.students-gallery .student-image {
+  width: 300px;
+  object-fit: cover;
+}
+
+.theme-wrapper {
+  background-image: url('/assets/wallpaper.PNG'); /* path to your image */
+  background-size: cover;       /* cover the entire area */
+  background-position: center;  /* center the image */
+  background-repeat: no-repeat; /* don’t repeat */
+  min-height: 100vh;            /* make sure it covers full viewport */
+}
+
+.wallpaper {
+  background-image: url('/assets/wallpaper.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 400px;
+  margin: 10px 0;
+  border-radius: 8px;
+  position: relative; /* Add this line */
+}
+
+.text-overlay {
+  position: absolute; /* Add this new class */
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* This centers the text */
+  color: white; /* Choose a color that stands out on the wallpaper */
+  font-family: sans-serif; /* Use a font that matches your design */
+  font-size: 20px; /* Adjust the size as needed */
+  text-align: center;
+}

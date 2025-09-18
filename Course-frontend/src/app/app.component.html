@@ -1,0 +1,72 @@
+<div [ngClass]="theme" class="theme-wrapper">
+  <!-- Top Bar / Navbar -->
+  <nav class="navbar">
+    <span class="logo">
+      <a [routerLink]="['/course']" class="logo-link">Courses By A-technologies</a>
+    </span>
+
+    <div class="nav-buttons">
+      <!-- Company Dropdown -->
+      <div class="dropdown">
+        <button class="nav-btn">Company</button>
+        <div class="dropdown-content">
+          <a (click)="onNavigate('about')">About Us</a>
+          <a (click)="onNavigate('careers')">Careers</a>
+          <a (click)="onNavigate('partners')">Partners</a>
+        </div>
+      </div>
+
+      <!-- Solutions Dropdown -->
+      <div class="dropdown">
+        <button class="nav-btn">Solutions</button>
+        <div class="dropdown-content">
+          <a (click)="onNavigate('product1')">Product 1</a>
+          <a (click)="onNavigate('product2')">Product 2</a>
+          <a (click)="onNavigate('product3')">Product 3</a>
+        </div>
+      </div>
+
+      <!-- Technology Dropdown -->
+      <div class="dropdown">
+        <button class="nav-btn">Technology</button>
+        <div class="dropdown-content">
+          <a (click)="onNavigate('ai')">AI</a>
+          <a (click)="onNavigate('cloud')">Cloud</a>
+          <a (click)="onNavigate('iot')">IoT</a>
+        </div>
+      </div>
+
+      <!-- CEO Corner Dropdown -->
+      <div class="dropdown">
+        <button class="nav-btn">CEO Corner</button>
+        <div class="dropdown-content">
+          <a (click)="onNavigate('message')">Message</a>
+          <a (click)="onNavigate('vision')">Vision</a>
+        </div>
+      </div>
+
+      <!-- Newsroom Dropdown -->
+      <div class="dropdown">
+        <button class="nav-btn">Newsroom</button>
+        <div class="dropdown-content">
+          <a (click)="onNavigate('press')">Press Releases</a>
+          <a (click)="onNavigate('media')">Media Coverage</a>
+        </div>
+      </div>
+    </div>
+
+    <button class="theme-toggle" (click)="toggleTheme()">Toggle Theme</button>
+  </nav>
+ 
+
+  <!-- Main Content -->
+  <!--<div class="main-content">
+    <h1>My Courses App</h1>
+    <router-outlet></router-outlet>
+  </div>
+</div>!-->
+
+<header>
+  </header>
+  <router-outlet></router-outlet>
+<app-footer></app-footer>

@@ -1,0 +1,180 @@
+/* Light Theme */
+.light-theme {
+  --bg-color: #f5f5f5;
+  --card-color: #fff;
+  --text-color: #333;
+  --button-color: #007bff;
+  --button-hover: #0056b3;
+}
+
+/* Dark Theme */
+.dark-theme {
+  --bg-color: #1e1e1e;
+  --card-color: #2a2a2a;
+  --text-color: #fff;
+  --button-color: #ff9800;
+  --button-hover: #e68900;
+}
+
+/* Apply theme variables */
+.theme-wrapper {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  min-height: 100vh;
+  padding: 20px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+ul li {
+  background-color: var(--card-color);
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+button {
+  background-color: var(--button-color);
+  color: var(--text-color);
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: var(--button-hover);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: var(--card-color);
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.nav-buttons button {
+  margin-left: 10px;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+.navbar .logo {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 20px; /* spacing between buttons */
+}
+
+.nav-buttons .nav-btn {
+  background: none;
+  border: none;
+  color: #1a1a1a;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 5px 0;
+  transition: color 0.3s, border-bottom 0.3s;
+}
+
+.nav-buttons .nav-btn:hover {
+  color: #0056b3; /* highlight color on hover */
+}
+
+.nav-buttons .nav-btn.active {
+  font-weight: bold;
+  color: #0056b3;
+  border-bottom: 2px solid #0056b3; /* underline active button */
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 10px;
+  position: relative;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%; /* directly below the button */
+  left: 0;
+  background-color: #fff;
+  min-width: 150px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+  z-index: 1000;
+  border-radius: 4px;
+}
+
+.dropdown-content a {
+  display: block;
+  padding: 8px 12px;
+  text-decoration: none;
+  color: #333;
+  cursor: pointer;
+}
+
+.dropdown-content a:hover {
+  background-color: #f0f0f0;
+}
+
+/* Show dropdown on hover */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Optional: style nav buttons */
+.nav-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px 12px;
+  font-weight: bold;
+}
+
+.nav-btn.active {
+  color: #007bff;
+}
+
+.logo-link {
+  text-decoration: none; /* removes underline */
+  color: inherit;        /* keeps the text color same as surrounding */
+  font-weight: bold;     /* optional, makes it stand out like a button */
+  cursor: pointer;       /* shows pointer on hover */
+}
+
+/* Optional hover effect */
+.logo-link:hover {
+  color: #007bff;       /* changes color on hover */
+}
+
+
+
+
+
+
+
+

@@ -1,0 +1,17 @@
+<div *ngIf="course">
+  <h2>{{ course.title }}</h2>
+  <p>{{ course.description }}</p>
+  <p>Price: ${{ course.price }}</p>
+  <p>Duration: {{ course.durationInHours }} hours</p>
+</div>
+
+<div *ngIf="!course">
+  <p>Course not found.</p>
+</div>
+
+<div *ngIf="longDescription; else noDescription">
+  <p>{{ longDescription }}</p>
+</div>
+<ng-template #noDescription>
+  <p>No long description available.</p>
+</ng-template>
