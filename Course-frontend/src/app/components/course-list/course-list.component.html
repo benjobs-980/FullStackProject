@@ -24,7 +24,7 @@
 </form>!-->
 
  <!--Wallpaper section-->
- <div class="wallpaper">
+<div class="wallpaper">
   <div class="text-overlay">
     <h1>Gain in-demand skills and advance your career with our expert-led, flexible courses.</h1>
   </div>
@@ -37,63 +37,61 @@
     </header>
     <div class="card-content">
       <section class="about-us-section">
-  <div class="container">
+        <div class="container">
 
-    <div class="about-section story-section">
-      <h3 class="section-title">Our Story</h3>
-      <p class="section-text">
-        Founded in 2022, A-Technologies was born from a simple idea: to make high-quality education accessible to everyone. We saw a gap between traditional learning and the fast-paced demands of modern careers. Our founder, Mr Shoeb Ur Rahman Shajee, set out to create a platform where learners could gain practical, job-ready skills without the constraints of a traditional classroom. From a small team of passionate educators, we've grown into a leading provider of online courses, empowering thousands of students to achieve their career goals.
-      </p>
-      <div class="about-image-container">
-        <img src="/assets/images/story.jpg" alt="A group of people collaborating in an office" class="about-image">
-      </div>
-    </div>
+          <div class="about-section story-section">
+            <h3 class="section-title">Our Story</h3>
+            <p class="section-text">
+              Founded in 2022, A-Technologies was born from a simple idea: to make high-quality education accessible to everyone. We saw a gap between traditional learning and the fast-paced demands of modern careers. Our founder, Mr Shoeb Ur Rahman Shajee, set out to create a platform where learners could gain practical, job-ready skills without the constraints of a traditional classroom. From a small team of passionate educators, we've grown into a leading provider of online courses, empowering thousands of students to achieve their career goals.
+            </p>
+            <div class="about-image-container">
+              <img src="/assets/images/story.jpg" alt="A group of people collaborating in an office" class="about-image">
+            </div>
+          </div>
 
-    <div class="about-section mission-section">
-      <h3 class="section-title">Our Mission</h3>
-      <p class="section-text">
-        Our mission is to **empower individuals through knowledge**. We believe that continuous learning is the key to unlocking potential and driving career growth. We're committed to providing a comprehensive curriculum of expert-led courses that are not only informative but also highly practical and relevant to today’s job market. We strive to create a flexible and supportive learning environment where every student can succeed.
-      </p>
-    </div>
+          <div class="about-section mission-section">
+            <h3 class="section-title">Our Mission</h3>
+            <p class="section-text">
+              Our mission is to <strong>empower individuals through knowledge</strong>. We believe that continuous learning is the key to unlocking potential and driving career growth. We're committed to providing a comprehensive curriculum of expert-led courses that are not only informative but also highly practical and relevant to today’s job market. We strive to create a flexible and supportive learning environment where every student can succeed.
+            </p>
+          </div>
 
-    <div class="about-section team-section">
-      <h3 class="section-title">Meet Our Team</h3>
-      <div class="about-image-container">
-        <img src="/assets/images/team.jpg" alt="A diverse group of professionals smiling" class="about-image">
-      </div>
-      <p class="section-text">
-        Behind every course is a team of dedicated professionals and industry experts. Our instructors are more than just teachers; they are seasoned practitioners with real-world experience, passionate about sharing their knowledge. We also have a dedicated support team ready to assist you on your learning journey. We're a diverse group united by a shared passion for education and a commitment to your success.
-      </p>
-    </div>
+          <div class="about-section team-section">
+            <h3 class="section-title">Meet Our Team</h3>
+            <div class="about-image-container">
+              <img src="/assets/images/team.jpg" alt="A diverse group of professionals smiling" class="about-image">
+            </div>
+            <p class="section-text">
+              Behind every course is a team of dedicated professionals and industry experts. Our instructors are more than just teachers; they are seasoned practitioners with real-world experience, passionate about sharing their knowledge. We also have a dedicated support team ready to assist you on your learning journey. We're a diverse group united by a shared passion for education and a commitment to your success.
+            </p>
+          </div>
 
-    <div class="students-section">
-      <h3 class="section-title">Success Stories</h3>
-      <div class="students-gallery">
-        <img src="/assets/images/student1.jpg" alt="Student using a laptop" class="student-image">
-        <img src="/assets/images/student2.jpg" alt="Student studying in a library" class="student-image">
-        <img src="/assets/images/student3.jpg" alt="Happy student on a video call" class="student-image">
-      </div>
-    </div>
+          <div class="students-section">
+            <h3 class="section-title">Success Stories</h3>
+            <div class="students-gallery">
+              <img src="/assets/images/student1.jpg" alt="Student using a laptop" class="student-image">
+              <img src="/assets/images/student2.jpg" alt="Student studying in a library" class="student-image">
+              <img src="/assets/images/student3.jpg" alt="Happy student on a video call" class="student-image">
+            </div>
+          </div>
 
-  </div>
-</section>
+        </div>
+      </section>
     </div>
   </article>
 </div>
 
+<!-- Available Courses Section -->
 <h2>Available Courses</h2>
 <ul class="course-list">
   <li *ngFor="let course of courses" class="course-card">
-    <a [routerLink]="['/course', course.id]" class="card-link">
-      <h3>{{ course?.title }}</h3>
-      <p>{{ course?.description }}</p>
+    <a [routerLink]="['/course', course.slug]" class="card-link">
+      <h3>{{ course.title }}</h3>
+      <p>{{ course.shortDescription }}</p>
       <div class="card-details">
-        <span>${{ course?.price }}</span>
-        <span>{{ course?.durationInHours }} Hr</span>
+        <span>${{ course.price }}</span>
+        <span>{{ course.durationInHours }} Hr</span>
       </div>
     </a>
   </li>
 </ul>
-
-
-

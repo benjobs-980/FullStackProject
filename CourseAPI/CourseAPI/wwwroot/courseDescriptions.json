@@ -1,6 +1,18 @@
 [
   {
-    "Id": 1,
-    "LongDescription": "Welcome to Python learning"
+    "id": 1,
+    "title": "Learn Python",
+    "shortDescription": "Intro to Python programming",
+    "price": 100,
+    "durationInHours": 40,
+    "slug": "python"
+  },
+  {
+    "id": 2,
+    "title": "Learn Ruby",
+    "shortDescription": "Intro to Ruby programming",
+    "price": 90,
+    "durationInHours": 35,
+    "slug": "ruby"
   }
 ]

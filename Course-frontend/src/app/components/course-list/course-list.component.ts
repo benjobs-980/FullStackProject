@@ -9,28 +9,23 @@ import { Course } from '../../models/course.model';
 })
 export class CourseListComponent implements OnInit {
   courses: Course[] = [];
-  newCourse: Course = new Course();
 
   constructor(private courseService: CourseService) {}
 
   ngOnInit(): void {
     this.loadCourses();
   }
-  
-  loadCourses(): void {
-    this.courseService.getCourses().subscribe(data => {
-      this.courses = data;
-    });
-  }
 
-  onSubmit(): void {
-    this.courseService.addCourse(this.newCourse).subscribe({
-      next: (course) => {
-        this.courses.push(course);
-        this.newCourse = new Course(); // reset form
-       
+  loadCourses(): void {
+    this.courseService.getCourses().subscribe({
+      next: (data: Course[]) => {
+        // Ensure slug exists for each course
+        this.courses = data.map(d => ({
+          ...d,        // copy all backend properties
+          slug: d.slug || d.title.toLowerCase().replace(/\s+/g, '-') // fallback if slug missing
+        }));
       },
-      error: (err) => console.error('Add course failed', err)
+      error: (err) => console.error('Failed to fetch courses', err)
     });
   }
 }
