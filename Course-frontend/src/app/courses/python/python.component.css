@@ -1,0 +1,63 @@
+.python-page {
+  display: flex;
+  font-family: Arial, sans-serif;
+}
+
+/*sidebar*/
+.sidebar {
+  width: 200px;
+  position: static;     
+  top: 110px;   /* increase this so it's below navbar */
+  left: 0;
+  height: calc(100vh - 90px); /* adjust height after pushing down */
+  background: #e2e4ea;
+  padding: 20px;
+  overflow-y: auto;
+  border-right: 1px solid #ddd;
+}
+
+.sidebar ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li {
+  margin-bottom: 12px;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: #333;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.sidebar a:hover {
+  color: #007bff;
+}
+
+/* Main content */
+.content {
+  margin-left: 12px;  /* Leaves space for sidebar */
+  padding: 20px;
+  flex: 1;
+}
+
+/* Sections */
+section {
+  margin-bottom: 80px;
+  scroll-margin-top: 90px; /* prevents hiding under navbar */
+}
+
+h2, h3, h4 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+pre {
+  background-color: #eee;
+  padding: 10px;
+  border-radius: 5px;
+  overflow-x: auto;
+}

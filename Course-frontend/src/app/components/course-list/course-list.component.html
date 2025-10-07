@@ -30,6 +30,23 @@
   </div>
 </div>
 
+<!-- Available Courses Section -->
+<h2>Available Courses</h2>
+<ul class="course-list">
+  <li *ngFor="let course of courses" class="course-card">
+    <a [routerLink]="['/course', course.slug]" class="card-link">
+      <h3>{{ course.title }}</h3>
+      <p>{{ course.shortDescription }}</p>
+      <div class="card-details">
+        <span>${{ course.price }}</span>
+        <span>{{ course.durationInHours }} Hr</span>
+      </div>
+    </a>
+  </li>
+</ul>
+
+
+
 <div class="col-md-4">
   <article class="company-card">
     <header class="card-header">
@@ -81,17 +98,4 @@
   </article>
 </div>
 
-<!-- Available Courses Section -->
-<h2>Available Courses</h2>
-<ul class="course-list">
-  <li *ngFor="let course of courses" class="course-card">
-    <a [routerLink]="['/course', course.slug]" class="card-link">
-      <h3>{{ course.title }}</h3>
-      <p>{{ course.shortDescription }}</p>
-      <div class="card-details">
-        <span>${{ course.price }}</span>
-        <span>{{ course.durationInHours }} Hr</span>
-      </div>
-    </a>
-  </li>
-</ul>
+

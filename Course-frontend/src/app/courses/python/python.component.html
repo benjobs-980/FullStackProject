@@ -1,19 +1,453 @@
-<h2>Learn Python</h2>
-<p>Intro to Python programming</p>
-<p>Price: $100</p>
-<p>Duration: 40 hours</p>
+<div class="python-page">
 
-<p>Welcome to Python learning. Python is versatile...</p>
+  <!-- Sidebar navigation -->
+  <nav class="sidebar">
+    <ul>
+      <li><a (click)="scrollTo('intro')">Introduction</a></li>
+      <li><a (click)="scrollTo('syntax')">Syntax</a></li>
+      <li><a (click)="scrollTo('example')">Example</a></li>
+      <li><a (click)="scrollTo('topics')">Topics Covered</a></li>
+      <li><a (click)="scrollTo('resources')">Resources</a></li>
 
-<h4>Example:</h4>
-<pre>print('Hello World')</pre>
+      <li><a (click)="scrollTo('comments')">Comments</a></li>
+      <li><a (click)="scrollTo('variables')">Variables</a></li>
+      <li><a (click)="scrollTo('data types')">Data Types</a></li>
+      <li><a (click)="scrollTo('numbers')">Numbers</a></li>
+      <li><a (click)="scrollTo('casting')">Casting</a></li>
 
-<h4>Topics Covered:</h4>
-<ul>
-  <li>Variables</li>
-  <li>Loops</li>
-  <li>Functions</li>
-  <li>OOP</li>
-</ul>
+      <li><a (click)="scrollTo('strings')">Strings</a></li>
+      <li><a (click)="scrollTo('booleans')">Boolean</a></li>
+      <li><a (click)="scrollTo('operators')">Operators</a></li>
+      <li><a (click)="scrollTo('lists')">Lists</a></li>
+      <li><a (click)="scrollTo('tuples')">Tuple</a></li>
 
-<a href="https://www.python.org/" target="_blank">Learn More</a>
+      <li><a (click)="scrollTo('sets')">Sets</a></li>
+      <li><a (click)="scrollTo('dictionaries')">Dictionaries</a></li>
+      <li><a (click)="scrollTo('if..else')">If..Else</a></li>
+      <li><a (click)="scrollTo('match')">Match</a></li>
+      <li><a (click)="scrollTo('while loops')">While Loops</a></li>
+
+      <li><a (click)="scrollTo('for loops')">For Loops</a></li>
+      <li><a (click)="scrollTo('functions')">Functions</a></li>
+      <li><a (click)="scrollTo('decorators')">Decorators</a></li>
+      <li><a (click)="scrollTo('range')">Range</a></li>
+      <li><a (click)="scrollTo('lambda')">Lambda</a></li>
+
+      <li><a (click)="scrollTo('arrays')">Arrays</a></li>
+      <li><a (click)="scrollTo('oop')">OOP</a></li>
+      <li><a (click)="scrollTo('classes/objects')">Classes/Objects</a></li>
+      <li><a (click)="scrollTo('inheritance')">Inheritance</a></li>
+      <li><a (click)="scrollTo('iterators')">Iterators</a></li>
+
+      <li><a (click)="scrollTo('polymorphism')">Polymorphism</a></li>
+      <li><a (click)="scrollTo('scope')">Scope</a></li>
+      <li><a (click)="scrollTo('modules')">Modules</a></li>
+      <li><a (click)="scrollTo('dates')">Dates</a></li>
+      <li><a (click)="scrollTo('math')">Math</a></li>
+
+      <li><a (click)="scrollTo('json')">JSON</a></li>
+      <li><a (click)="scrollTo('regex')">RegEX</a></li>
+      <li><a (click)="scrollTo('pip')">PIP</a></li>
+      <li><a (click)="scrollTo('try..except')">Try..Except</a></li>
+      <li><a (click)="scrollTo('string formatting')">String Formatting</a></li>
+
+      <li><a (click)="scrollTo('none')">None</a></li>
+      <li><a (click)="scrollTo('user input')">User Input</a></li>
+      <li><a (click)="scrollTo('virtualenv')">VirtualEnv</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main content -->
+  <div class="content">
+
+    <section id="intro">
+      <h2>Learn Python</h2>
+      <p>Python is a high-level, versatile programming language used for web development, data science, AI, automation, and more.</p>
+    </section>
+
+    <section id="syntax">
+      <h3>Syntax</h3>
+      <p>Python uses indentation to define code blocks.</p>
+      <pre>
+if 5 > 2:
+    print("Five is greater than two!")
+      </pre>
+    </section>
+
+    <section id="example">
+      <h3>Example</h3>
+      <pre>
+print("Hello, World!")
+      </pre>
+    </section>
+
+    <section id="topics">
+      <h3>Topics Covered</h3>
+      <ul>
+        <li>Variables</li>
+        <li>Data Types</li>
+        <li>Loops</li>
+        <li>Functions</li>
+        <li>OOP</li>
+      </ul>
+    </section>
+
+    <section id="resources">
+      <a href="https://www.python.org/" target="_blank">Learn More at Python.org</a>
+    </section>
+
+    <section id="comments">
+      <h3>Comments</h3>
+      <p>Single line comments start with <code>#</code>.</p>
+      <pre>
+# This is a comment
+print("Hello")
+      </pre>
+    </section>
+
+    <section id="variables">
+      <h3>Variables</h3>
+      <p>Variables store values in memory.</p>
+      <pre>
+x = 5
+y = "John"
+print(x, y)
+      </pre>
+    </section>
+
+    <section id="data types">
+      <h3>Data Types</h3>
+      <p>Python has types like <code>int</code>, <code>float</code>, <code>str</code>, <code>list</code>, etc.</p>
+      <pre>
+x = 10
+y = 3.14
+z = "Hello"
+print(type(x), type(y), type(z))
+      </pre>
+    </section>
+
+    <section id="numbers">
+      <h3>Numbers</h3>
+      <p>Integers, floats, and complex numbers.</p>
+      <pre>
+a = 1
+b = 2.8
+c = 1j
+      </pre>
+    </section>
+
+    <section id="casting">
+      <h3>Casting</h3>
+      <pre>
+x = int("5")
+y = float("3.2")
+print(x, y)
+      </pre>
+    </section>
+
+    <section id="strings">
+      <h3>Strings</h3>
+      <pre>
+txt = "Hello World"
+print(txt.upper())
+print(txt[0:5])
+      </pre>
+    </section>
+
+    <section id="booleans">
+      <h3>Booleans</h3>
+      <pre>
+print(10 > 5)  # True
+      </pre>
+    </section>
+
+    <section id="operators">
+      <h3>Operators</h3>
+      <pre>
+print(5 + 3)
+print(10 // 3)
+      </pre>
+    </section>
+
+    <section id="lists">
+      <h3>Lists</h3>
+      <pre>
+fruits = ["apple", "banana", "cherry"]
+print(fruits[0])
+      </pre>
+    </section>
+
+    <section id="tuples">
+      <h3>Tuples</h3>
+      <pre>
+thistuple = ("apple", "banana", "cherry")
+print(thistuple[1])
+      </pre>
+    </section>
+
+    <section id="sets">
+      <h3>Sets</h3>
+      <pre>
+s = {{ '{' }}"apple", "banana", "cherry"{{ '}' }}
+print("apple" in s)
+      </pre>
+    </section>
+
+    <section id="dictionaries">
+      <h3>Dictionaries</h3>
+      <pre>
+person = {{ '{' }}"name": "John", "age": 30{{ '}' }}
+print(person["name"])
+      </pre>
+    </section>
+
+    <section id="if..else">
+      <h3>If..Else</h3>
+      <pre>
+x = 10
+if x > 5:
+    print("Yes")
+else:
+    print("No")
+      </pre>
+    </section>
+
+    <section id="match">
+      <h3>Match</h3>
+      <pre>
+x = 2
+match x:
+    case 1: print("One")
+    case 2: print("Two")
+      </pre>
+    </section>
+
+    <section id="while loops">
+      <h3>While Loops</h3>
+      <pre>
+i = 1
+while i < 5:
+    print(i)
+    i += 1
+      </pre>
+    </section>
+
+    <section id="for loops">
+      <h3>For Loops</h3>
+      <pre>
+for x in range(5):
+    print(x)
+      </pre>
+    </section>
+
+    <section id="functions">
+      <h3>Functions</h3>
+      <pre>
+def greet(name):
+    return "Hello " + name
+print(greet("John"))
+      </pre>
+    </section>
+
+    <section id="decorators">
+      <h3>Decorators</h3>
+      <pre>
+def deco(func):
+    def wrapper():
+        print("Before")
+        func()
+    return wrapper
+
+@deco
+def say():
+    print("Hello")
+say()
+      </pre>
+    </section>
+
+    <section id="range">
+      <h3>Range</h3>
+      <pre>
+for x in range(2, 10, 2):
+    print(x)
+      </pre>
+    </section>
+
+    <section id="lambda">
+      <h3>Lambda</h3>
+      <pre>
+x = lambda a: a + 10
+print(x(5))
+      </pre>
+    </section>
+
+    <section id="arrays">
+      <h3>Arrays</h3>
+      <p>Python uses lists as arrays.</p>
+      <pre>
+arr = [1, 2, 3]
+print(arr[1])
+      </pre>
+    </section>
+
+    <section id="oop">
+      <h3>OOP</h3>
+      <p>Python supports classes and objects.</p>
+    </section>
+
+    <section id="classes/objects">
+      <h3>Classes/Objects</h3>
+      <pre>
+class Person:
+    def __init__(self, name):
+        self.name = name
+p = Person("John")
+print(p.name)
+      </pre>
+    </section>
+
+    <section id="inheritance">
+      <h3>Inheritance</h3>
+      <pre>
+class Animal:
+    def sound(self):
+        print("Sound")
+
+class Dog(Animal):
+    pass
+
+d = Dog()
+d.sound()
+      </pre>
+    </section>
+
+    <section id="iterators">
+      <h3>Iterators</h3>
+      <pre>
+mylist = [1,2,3]
+it = iter(mylist)
+print(next(it))
+      </pre>
+    </section>
+
+    <section id="polymorphism">
+      <h3>Polymorphism</h3>
+      <pre>
+class Cat:
+    def sound(self): print("Meow")
+
+class Dog:
+    def sound(self): print("Woof")
+
+for a in (Cat(), Dog()):
+    a.sound()
+      </pre>
+    </section>
+
+    <section id="scope">
+      <h3>Scope</h3>
+      <pre>
+x = 10
+def func():
+    global x
+    x = 20
+func()
+print(x)
+      </pre>
+    </section>
+
+    <section id="modules">
+      <h3>Modules</h3>
+      <pre>
+import math
+print(math.sqrt(16))
+      </pre>
+    </section>
+
+    <section id="dates">
+      <h3>Dates</h3>
+      <pre>
+import datetime
+print(datetime.datetime.now())
+      </pre>
+    </section>
+
+    <section id="math">
+      <h3>Math</h3>
+      <pre>
+import math
+print(math.pi)
+      </pre>
+    </section>
+
+    <section id="json">
+      <h3>JSON</h3>
+      <pre>
+import json
+x = '{{ '{' }}"name":"John"{{ '}' }}'
+y = json.loads(x)
+print(y["name"])
+      </pre>
+    </section>
+
+    <section id="regex">
+      <h3>RegEx</h3>
+      <pre>
+import re
+txt = "The rain"
+print(re.search("rain", txt))
+      </pre>
+    </section>
+
+    <section id="pip">
+      <h3>PIP</h3>
+      <p>PIP installs Python packages.</p>
+      <pre>
+pip install requests
+      </pre>
+    </section>
+
+    <section id="try..except">
+      <h3>Try..Except</h3>
+      <pre>
+try:
+    x = 1/0
+except:
+    print("Error")
+      </pre>
+    </section>
+
+    <section id="string formatting">
+      <h3>String Formatting</h3>
+      <pre>
+name = "John"
+print(f"Hello {{ '{' }}name{{ '}' }})
+      </pre>
+    </section>
+
+    <section id="none">
+      <h3>None</h3>
+      <pre>
+x = None
+print(x)
+      </pre>
+    </section>
+
+    <section id="user input">
+      <h3>User Input</h3>
+      <pre>
+name = input("Enter name: ")
+print("Hello", name)
+      </pre>
+    </section>
+
+    <section id="virtualenv">
+      <h3>VirtualEnv</h3>
+      <p>Virtual environments isolate Python projects.</p>
+      <pre>
+python -m venv myenv
+      </pre>
+    </section>
+
+  </div>
+</div>
